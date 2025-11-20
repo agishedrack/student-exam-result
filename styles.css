@@ -1,0 +1,209 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+.container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  padding: 1rem;
+  background-color: rgb(253, 245, 245);
+}
+.im {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.75rem;
+}
+img {
+  height: 60px;
+  border-radius: 50rem;
+  width: 100%;
+}
+.top svg {
+  fill: black;
+}
+.std {
+  padding-top: 1rem;
+}
+.info {
+  display: flex;
+  flex-direction: row;
+  gap: 3rem;
+}
+.image-profile {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  text-align: center;
+  gap: 15rem;
+  background-color: rgb(146, 80, 209);
+  width: 40%;
+  padding: 0.7rem 0.6rem;
+  color: white;
+  border-radius: 0.75rem;
+}
+.card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  text-align: center;
+  padding: 1rem 2rem;
+  gap: 1rem;
+}
+.twel {
+  font-size: x-large;
+  font-weight: 600;
+  align-items: center;
+  display: flex;
+  gap: 0.75rem;
+}
+.card svg {
+  fill: rgb(198, 21, 21);
+  background-color: rgb(218, 232, 227);
+  border-radius: 0.3rem;
+  padding: 0.1rem 0.4rem;
+  width: 50px;
+  height: 50px;
+}
+.results {
+  padding-top: 2rem;
+}
+.three-cards {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  text-align: center;
+  gap: 5rem;
+  padding-top: 2rem;
+  padding: 1rem;
+}
+.act svg {
+  fill: black;
+}
+.sub {
+  display: flex;
+  flex-direction: row;
+  text-align: center;
+  align-items: center;
+  gap: 8rem;
+  padding-top: 2rem;
+  border: 1px solid black;
+  padding: 1rem;
+}
+.act {
+  display: flex;
+  align-items: center;
+  text-align: center;
+}
+
+.grades {
+  display: flex;
+  flex-direction: column;
+
+  text-align: center;
+}
+.exam svg {
+  fill: black;
+}
+.exam a {
+  display: flex;
+  background-color: rgb(196, 186, 186);
+  padding: 0.2rem 0.4rem;
+  border-radius: 0.75rem;
+}
+.exam {
+  display: flex;
+  flex-direction: row;
+  background-color: rgb(169, 147, 147);
+  border-radius: 0.75rem;
+  padding: 0.3rem 0.5rem;
+  justify-content: space-between;
+
+  text-align: center;
+}
+.card-one {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  background-color: rgb(202, 202, 202);
+  border-radius: 0.75rem;
+  gap: 1rem;
+  padding: 0.75rem 0.6rem;
+  box-shadow: 10px 5px 5px rgba(0, 0, 0, 0, 3);
+}
+.pro a {
+  color: white;
+}
+.pro {
+  border: 2px solid rgb(186, 98, 98);
+  padding: 0.5rem;
+  border-radius: 0.3rem;
+  width: 35%;
+}
+.top a {
+  display: flex;
+  flex-direction: row;
+  background-color: rgb(117, 105, 127);
+  padding: 0.3rem 0.5rem;
+  border-radius: 0.75rem;
+  gap: 3rem;
+}
+.top {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  text-align: center;
+  justify-content: space-between;
+  background-color: rgb(239, 236, 232);
+  padding: 0.3rem 0.75rem;
+  border-radius: 0.75rem;
+}
+.drawer {
+  display: flex;
+  height: auto;
+  width: 15%;
+  flex-direction: column;
+  background-color: azure;
+}
+.main-card {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  width: 100%;
+  padding: 1rem;
+}
+.hm {
+  color: blueviolet;
+}
+.hmm {
+  color: blueviolet;
+  background-color: rgb(150, 134, 166);
+  border-radius: 0.7rem 1rem;
+  padding: 0.3rem;
+  font-size: x-large;
+  width: 80%;
+}
+.stt svg {
+  fill: black;
+}
+.svv svg {
+  fill: black;
+}
+.st {
+  display: flex;
+  flex-direction: row;
+  padding: 1rem 1.7rem;
+
+  justify-content: space-between;
+}
+.stt {
+  display: flex;
+  flex-direction: row;
+}
+.ast {
+  padding-left: 3.5rem;
+}
